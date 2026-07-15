@@ -1,0 +1,9 @@
+{% if cookiecutter.use_langgraph_server == "y" %}
+{
+  "dependencies": ["."],
+  "graphs": {
+    "{{ cookiecutter.workflow_name }}": "./src/{{ cookiecutter.module_name }}/graph.py:build_graph"
+  },
+  "env": ".env"
+}
+{% endif %}

@@ -1,0 +1,27 @@
+{
+  "workflow_name": "e2b-xml-parser",
+  "workflow_class_name": "E2BXmlParser",
+  "pattern_category": [
+    "document-processing",
+    "data-extraction",
+    "compliance-review",
+    "customer-intake"
+  ],
+  "primary_pattern": [
+    "plan-execute-review"
+  ],
+  "include_hitl": "y",
+  "include_guardrails": "y",
+  "use_langgraph_server": "y",
+  "llm_provider": [
+    "litellm"
+  ],
+  "bedrock_llm_model": [
+    "anthropic.claude-3-5-haiku-20241022-v1:0",
+    "anthropic.claude-3-5-sonnet-20241022-v2:0"
+  ],
+  "use_shared_database": "y",
+  "module_name": "{{ cookiecutter.workflow_name|replace('-', '_') }}",
+  "workflow_title": "{{ cookiecutter.workflow_name|replace('-', ' ')|title }}",
+  "stack_module_name": "{{ cookiecutter.workflow_class_name|lower }}_stack"
+}

@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "{{ cookiecutter.workflow_name }}"
+version = "0.1.0"
+description = "{{ cookiecutter.workflow_title }} — LangGraph plan-execute-review workflow"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+    "langchain-community>=0.3.0",
+    "langchain-litellm>=0.1.0",
+    "litellm>=1.0.0",
+    "python-dotenv>=1.0.0",
+    "pydantic-settings>=2.0.0",
+    "lxml>=5.0.0",
+    "typing-extensions>=4.0.0",
+{% if cookiecutter.use_shared_database == "y" %}
+    "langgraph-checkpoint-postgres>=2.0.0",
+    "psycopg[pool]>=3.1.0",
+{% endif %}
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+    "ruff>=0.6.0",
+    "grandalf>=0.8",
+]
+
+[project.scripts]
+{{ cookiecutter.module_name }} = "{{ cookiecutter.module_name }}.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

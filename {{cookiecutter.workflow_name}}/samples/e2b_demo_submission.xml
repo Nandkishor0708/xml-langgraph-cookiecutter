@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<e2b:Submission xmlns:e2b="urn:ich:e2b:submission:v3">
+  <e2b:Header>
+    <e2b:MessageId>ICH-E2B-DEMO-2026-0042</e2b:MessageId>
+    <e2b:TransmissionDate>2026-07-15T10:30:00Z</e2b:TransmissionDate>
+    <e2b:Sender>
+      <e2b:Organization>Acme Pharmaceuticals Ltd.</e2b:Organization>
+      <e2b:Country>US</e2b:Country>
+    </e2b:Sender>
+    <e2b:Receiver>
+      <e2b:Organization>FDA FAERS Gateway</e2b:Organization>
+      <e2b:Country>US</e2b:Country>
+    </e2b:Receiver>
+  </e2b:Header>
+  <e2b:Body>
+    <e2b:SafetyReport>
+      <e2b:ReportId>US-ACME-2026-000187</e2b:ReportId>
+      <e2b:ReportType>Initial</e2b:ReportType>
+      <e2b:ReceiveDate>2026-07-10</e2b:ReceiveDate>
+      <e2b:Patient>
+        <e2b:PatientId>PT-77821</e2b:PatientId>
+        <e2b:Age unit="a">54</e2b:Age>
+        <e2b:Sex>M</e2b:Sex>
+        <e2b:Weight unit="kg">82</e2b:Weight>
+      </e2b:Patient>
+      <e2b:Reaction>
+        <e2b:ReactionMedDRA>10037660</e2b:ReactionMedDRA>
+        <e2b:ReactionTerm>Severe headache</e2b:ReactionTerm>
+        <e2b:Outcome>Recovered</e2b:Outcome>
+        <e2b:Seriousness>Not serious</e2b:Seriousness>
+      </e2b:Reaction>
+      <e2b:Drug>
+        <e2b:DrugName>AcmePainRelief 500mg</e2b:DrugName>
+        <e2b:ActiveSubstance>Paracetamol</e2b:ActiveSubstance>
+        <e2b:Dose>500 mg twice daily</e2b:Dose>
+        <e2b:Route>Oral</e2b:Route>
+        <e2b:Indication>Pain management</e2b:Indication>
+        <e2b:ActionTaken>Drug withdrawn</e2b:ActionTaken>
+      </e2b:Drug>
+      <e2b:Narrative>
+        Patient developed severe headache 48 hours after starting AcmePainRelief.
+        Symptoms resolved within 3 days after discontinuation. No concomitant medications reported.
+      </e2b:Narrative>
+    </e2b:SafetyReport>
+  </e2b:Body>
+</e2b:Submission>
